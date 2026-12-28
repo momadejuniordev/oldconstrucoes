@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://oldconstrucoes.co.mz/sitemap.xml
